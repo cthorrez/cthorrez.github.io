@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <script src="jquery.js"></script>
+    <script>
+      $(function(){
+        $("#base").load("base.html #left");
+      });
+    </script>
+    <meta charset=UTF-8>
+    <meta name=description content="">
+    <meta name=keywords content="">
+    <title>Papers</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+  </head>
+
+  <body id=body>
+    <div id=frame>
+      <div id="base"></div>
+      <div id=right>
+        <h3>Papers</h3>
+
+        <h3>Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation</h3>
+        <p>
+          Anastasios N. Angelopoulos, Kai-Wei Chang, Wei-Lin Chiang, Sam Corbett-Davies, Evan Frick, Thu Le, Shawn Liu, Chen Peng, Rattana Pukdee, Ion Stoica, Lezhi Tan, <b>Clayton Thorrez</b>, Ryan J. Tibshirani, Aryan Vichare, Kunhe Yang, Wayne Zhang, Tijana Zrnic. December 2026.
+          <a href="https://arxiv.org/abs/2612.27331">[paper]</a>
+        </p>
+
+        <h3>EsportsBench: A Collection of Datasets for Benchmarking Rating Systems in Esports</h3>
+        <p>
+          Clayton Thorrez. 2024.
+          <a href="papers/esportsbench/EsportsBench_preprint.pdf">[paper]</a>
+          <a href="https://github.com/cthorrez/esports-bench">[code]</a>
+          <a href="https://huggingface.co/datasets/EsportsBench/EsportsBench">[dataset]</a>
+        </p>
+      </div> <!--right-->
+
+      <div id="footer"></div>
+    </div> <!--frame-->
+  </body>
+</html>
